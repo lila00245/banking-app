@@ -1,0 +1,309 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram name="Dashboard (Opening) Screen" id="8gwqgAiDjXBawQR5LCXz">
+    <mxGraphModel dx="2033" dy="2709" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="I_OMXwapv79icvoPPI6G-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=20;align=left;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;$xx - &amp;lt;note,,,&amp;gt;, x/xx&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="420" width="250" x="580" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="0eG7elXTD8_p3QzlBl9K-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=20;align=left;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;$xx - &amp;lt;note,,,&amp;gt;, x/xx&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="420" width="250" x="300" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="0eG7elXTD8_p3QzlBl9K-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=20;align=left;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;$xx - &amp;lt;note,,,&amp;gt;, x/xx&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="420" width="250" x="20" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=50;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontStyle=4" value="&lt;font&gt;+&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="355" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;u&gt;Balance&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="380" x="25" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;u&gt;Current Monthly Expenses&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="380" x="445" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;u&gt;Current Monthly Income&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="380" x="445" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="0eG7elXTD8_p3QzlBl9K-4" edge="1" parent="1" source="nB8Qx3LoP1MTQRsuFf5t-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="0eG7elXTD8_p3QzlBl9K-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;u&gt;Category 1&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="250" x="20" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;u&gt;Category 2&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="250" x="300" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;u&gt;Category 3&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="250" x="580" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-16" edge="1" parent="1" source="nB8Qx3LoP1MTQRsuFf5t-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.005;entryY=0.659;entryDx=0;entryDy=0;entryPerimeter=0;" target="nB8Qx3LoP1MTQRsuFf5t-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-14" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=33;" value="Top 3 Categories w/ monthly (or whole) totals" vertex="1">
+          <mxGeometry height="170" width="260" x="-285" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="nB8Qx3LoP1MTQRsuFf5t-17" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="890" as="sourcePoint" />
+            <mxPoint x="850" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J5xf4Z9woRM7i3GYrPmd-1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=36;" value="anything underlined (___) means it is interactable / you can click on it and it will take you somewhere / do something" vertex="1">
+          <mxGeometry height="200" width="510" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="J5xf4Z9woRM7i3GYrPmd-4" edge="1" parent="1" source="J5xf4Z9woRM7i3GYrPmd-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="nB8Qx3LoP1MTQRsuFf5t-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J5xf4Z9woRM7i3GYrPmd-3" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=45;" value="main button for quickly adding trasnactions" vertex="1">
+          <mxGeometry height="210" width="310" x="-285" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="-00A9S-Fo3h9OaZ-B4LP-2" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=31;" value="eventually could change monthly --&amp;gt; weekly OR even annually depending on what you want to track ig (but mine will be monthly for now and for a while lol)" vertex="1">
+          <mxGeometry height="190" width="560" x="910" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="-00A9S-Fo3h9OaZ-B4LP-3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="890" as="sourcePoint" />
+            <mxPoint x="450" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J5xf4Z9woRM7i3GYrPmd-2" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=42;" value="to start, these underlined things will NOT do anything, just show you current statuses simplistically w/ no &#39;history&#39; option" vertex="1">
+          <mxGeometry height="310" width="480" x="600" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="-00A9S-Fo3h9OaZ-B4LP-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=31;" value="Could have welcome page here with&amp;nbsp;&lt;div&gt;&#39;hi &amp;lt;name&amp;gt;&#39; and&lt;/div&gt;&lt;div&gt;&amp;nbsp;&#39;today&#39;s date is: xx/xx/xxxx&#39;&lt;/div&gt;&lt;div&gt;&#39;you&#39;re (not) on track for monthly goals&#39;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="840" x="5" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="I_OMXwapv79icvoPPI6G-2" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=31;" value="most recent like 10 transactions for quick checking" vertex="1">
+          <mxGeometry height="160" width="260" x="-290" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="I_OMXwapv79icvoPPI6G-3" edge="1" parent="1" source="I_OMXwapv79icvoPPI6G-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.016;entryY=0.193;entryDx=0;entryDy=0;entryPerimeter=0;" target="0eG7elXTD8_p3QzlBl9K-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="I_OMXwapv79icvoPPI6G-5" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=25;" value="eventually able to customize top categories, but to start, will prob hard code to be top 3 recent or top 3 frequently used categories" vertex="1">
+          <mxGeometry height="160" width="370" x="-680" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="I_OMXwapv79icvoPPI6G-6" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=25;" value="eventually, maybe also able to click on one of these quick access transactions, and like re-add it (with today&#39;s date or date of choosing)" vertex="1">
+          <mxGeometry height="160" width="370" x="-680" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="HnBMuENsndG6RVVueRbU-1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=53;" value="FOR COMPLETE SIMPLICITY: only have BLUE AND GREY boxes to start" vertex="1">
+          <mxGeometry height="160" width="900" x="540" y="870" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Clicking on &#39;+&#39;" id="7LkjZ2vGQEMd8aR5kBJU">
+    <mxGraphModel dx="3333" dy="1611" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="61jgyxlEGYbm0nEq97en-0" />
+        <mxCell id="61jgyxlEGYbm0nEq97en-1" parent="61jgyxlEGYbm0nEq97en-0" />
+        <mxCell id="61jgyxlEGYbm0nEq97en-3" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;u&gt;Balance&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="380" x="25" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="61jgyxlEGYbm0nEq97en-4" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;u&gt;Current Monthly Expenses&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="380" x="445" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="61jgyxlEGYbm0nEq97en-5" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;u&gt;Current Monthly Income&lt;/u&gt;: $XXX.XX" vertex="1">
+          <mxGeometry height="60" width="380" x="445" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="61jgyxlEGYbm0nEq97en-6" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;u&gt;Category 1&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="20" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="61jgyxlEGYbm0nEq97en-7" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;u&gt;Category 2&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="300" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="61jgyxlEGYbm0nEq97en-8" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;u&gt;Category 3&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="250" x="580" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="EZWrK6D9cAOdyGVrb3a0-0" edge="1" parent="61jgyxlEGYbm0nEq97en-1" source="j6ls9D6-7mqVGgdAML1r-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="61jgyxlEGYbm0nEq97en-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EZWrK6D9cAOdyGVrb3a0-1" edge="1" parent="61jgyxlEGYbm0nEq97en-1" source="j6ls9D6-7mqVGgdAML1r-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="61jgyxlEGYbm0nEq97en-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="j6ls9D6-7mqVGgdAML1r-4" parent="61jgyxlEGYbm0nEq97en-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=54;" value="everything here is blurred out" vertex="1">
+          <mxGeometry height="290" width="260" x="-360" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="j6ls9D6-7mqVGgdAML1r-5" connectable="0" parent="61jgyxlEGYbm0nEq97en-1" style="group" value="" vertex="1">
+          <mxGeometry height="340" width="323" x="257" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="8HBUQnODALYxTiDRPvtf-0" parent="j6ls9D6-7mqVGgdAML1r-5" style="ellipse;whiteSpace=wrap;html=1;fontSize=50;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="&lt;font&gt;+&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="98.5" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="j6ls9D6-7mqVGgdAML1r-0" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fontStyle=4" value="add expense" vertex="1">
+          <mxGeometry height="96.66666666666667" width="323" x="264" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="j6ls9D6-7mqVGgdAML1r-2" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fontStyle=4" value="add income" vertex="1">
+          <mxGeometry height="96.66666666666667" width="323" x="264" y="746.6666666666666" as="geometry" />
+        </mxCell>
+        <mxCell id="j6ls9D6-7mqVGgdAML1r-3" parent="61jgyxlEGYbm0nEq97en-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fontStyle=4" value="add recurring expense" vertex="1">
+          <mxGeometry height="96.66666666666667" width="323" x="264" y="843.3333333333334" as="geometry" />
+        </mxCell>
+        <mxCell id="EZWrK6D9cAOdyGVrb3a0-2" edge="1" parent="61jgyxlEGYbm0nEq97en-1" source="8HBUQnODALYxTiDRPvtf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="j6ls9D6-7mqVGgdAML1r-0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EZWrK6D9cAOdyGVrb3a0-3" edge="1" parent="61jgyxlEGYbm0nEq97en-1" source="8HBUQnODALYxTiDRPvtf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="j6ls9D6-7mqVGgdAML1r-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8HBUQnODALYxTiDRPvtf-1" parent="61jgyxlEGYbm0nEq97en-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=45;" value="only the first two for now, third one (recurring) will be added later" vertex="1">
+          <mxGeometry height="225" width="370" x="-210" y="682.5" as="geometry" />
+        </mxCell>
+        <mxCell id="8HBUQnODALYxTiDRPvtf-2" parent="61jgyxlEGYbm0nEq97en-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=35;" value="tapping anywhere outside of the three boxes will take you back to the home screen" vertex="1">
+          <mxGeometry height="180" width="390" x="450" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="EZWrK6D9cAOdyGVrb3a0-5" edge="1" parent="61jgyxlEGYbm0nEq97en-1" source="EZWrK6D9cAOdyGVrb3a0-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=220;exitDy=80;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="8HBUQnODALYxTiDRPvtf-0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EZWrK6D9cAOdyGVrb3a0-4" parent="61jgyxlEGYbm0nEq97en-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=35;" value="this button also probably blurred out..." vertex="1">
+          <mxGeometry height="140" width="220" x="620" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="bxn_RsocBEgdKWKHxBxU-0" parent="61jgyxlEGYbm0nEq97en-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=34;" value="TO START, HAVE &#39;+&#39; take you directly to the add expense screen, will add income functionality later" vertex="1">
+          <mxGeometry height="160" width="550" x="630" y="715" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="qA2dQK40M-9eb9BpAiQy" name="&#39;add expense&#39;">
+    <mxGraphModel dx="637" dy="866" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-19" connectable="0" parent="1" style="group;fontSize=50;" value="" vertex="1">
+          <mxGeometry height="520" width="1403.25" x="140" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="0Ic4s-W780_pSXiyzwV2-1" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Amount:" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" y="107.35483870967742" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-1" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;" value="enter amount..." vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" x="300" y="107.35483870967742" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-2" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Category:" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" y="214.70967741935485" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-3" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;" value="enter category..." vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" x="300" y="214.70967741935485" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-4" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Date:" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" y="429.4193548387097" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-5" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;" value="enter date..." vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" x="300" y="429.4193548387097" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-6" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Note:" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" y="322.06451612903226" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-7" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;" value="enter note...&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(optional)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" x="300" y="322.06451612903226" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-16" edge="1" parent="hNP_xX8idKcYYM_aNFSa-19" source="hNP_xX8idKcYYM_aNFSa-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=654.5;exitDy=47.5;exitPerimeter=0;" target="hNP_xX8idKcYYM_aNFSa-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-8" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=23;" value="as you type, suggestions appear.&amp;nbsp;if you click on box, drop down of current categories w/ most used or most recent on top." vertex="1">
+          <mxGeometry height="100.64516129032259" width="654.5" x="733.5" y="204.6451612903226" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-9" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=25;" value="when you enter amount, most recent transactions or most common w/ that amount appear, allowing you to autofill" vertex="1">
+          <mxGeometry height="107.35483870967742" width="649" x="735.5" y="93.93548387096774" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-10" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=35;" value="more complicated tasks to add later on..." vertex="1">
+          <mxGeometry height="67.0967741935484" width="685" x="718.25" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-17" edge="1" parent="hNP_xX8idKcYYM_aNFSa-19" source="hNP_xX8idKcYYM_aNFSa-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=654.5;exitDy=47.5;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="hNP_xX8idKcYYM_aNFSa-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-13" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=25;" value="completely optional to add note, could be auto filled from earlier. if it is and no te gusta, there will be an x to the side to clear it. lowk character limit too" vertex="1">
+          <mxGeometry height="100.64516129032259" width="654.5" x="738.75" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-18" edge="1" parent="hNP_xX8idKcYYM_aNFSa-19" source="hNP_xX8idKcYYM_aNFSa-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=654.5;exitDy=47.5;exitPerimeter=0;" target="hNP_xX8idKcYYM_aNFSa-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-14" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=25;" value="current date is prefilled. if you click on box, calendar drop down menu appears, with current date highlighted. click on it or a different date." vertex="1">
+          <mxGeometry height="100.64516129032259" width="654.5" x="738.75" y="419.35483870967744" as="geometry" />
+        </mxCell>
+        <mxCell id="3rVhS_zieSSUJFYrYtQH-1" parent="hNP_xX8idKcYYM_aNFSa-19" style="rounded=0;whiteSpace=wrap;html=1;fontSize=50;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="EXPENSE" vertex="1">
+          <mxGeometry height="60" width="570" y="3.55" as="geometry" />
+        </mxCell>
+        <mxCell id="hNP_xX8idKcYYM_aNFSa-15" edge="1" parent="hNP_xX8idKcYYM_aNFSa-19" source="hNP_xX8idKcYYM_aNFSa-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=649;exitDy=63.67741935483871;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="hNP_xX8idKcYYM_aNFSa-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5upGWTMNRzyMmhj7da9e-1" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=36;" value="float" vertex="1">
+          <mxGeometry height="51.29" width="120" x="225" y="93.94000000000003" as="geometry" />
+        </mxCell>
+        <mxCell id="5upGWTMNRzyMmhj7da9e-4" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=36;" value="string" vertex="1">
+          <mxGeometry height="51.29" width="120" x="210" y="204.64999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="5upGWTMNRzyMmhj7da9e-5" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=36;" value="string" vertex="1">
+          <mxGeometry height="51.29" width="120" x="190" y="305.29" as="geometry" />
+        </mxCell>
+        <mxCell id="5upGWTMNRzyMmhj7da9e-6" parent="hNP_xX8idKcYYM_aNFSa-19" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=0;autosizeText=1;fontSize=36;" value="date" vertex="1">
+          <mxGeometry height="51.29" width="120" x="220" y="429.41999999999996" as="geometry" />
+        </mxCell>
+        <mxCell id="387w-NnWQca42PwWtkEw-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=50;fillColor=#d5e8d4;strokeColor=#82b366;" value="DONE" vertex="1">
+          <mxGeometry height="60" width="550" x="150" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="387w-NnWQca42PwWtkEw-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=50;fillColor=#f8cecc;strokeColor=#b85450;" value="CANCEL" vertex="1">
+          <mxGeometry height="60" width="550" x="150" y="740" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="&#39;add income&#39;" id="CpGByxZQxgHuYWBPs55k">
+    <mxGraphModel dx="920" dy="1251" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-0" />
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-1" parent="lW0rk7_xP5W72EnTAg6j-0" />
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-2" connectable="0" parent="lW0rk7_xP5W72EnTAg6j-1" style="group" value="" vertex="1">
+          <mxGeometry height="520" width="1403.25" x="140" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-3" parent="lW0rk7_xP5W72EnTAg6j-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Amount:" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" y="107.35483870967742" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-4" parent="lW0rk7_xP5W72EnTAg6j-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;" value="enter amount..." vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" x="300" y="107.35483870967742" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-7" parent="lW0rk7_xP5W72EnTAg6j-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Date:" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" y="327.4193548387097" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-8" parent="lW0rk7_xP5W72EnTAg6j-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;" value="enter date..." vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" x="300" y="327.4193548387097" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-9" parent="lW0rk7_xP5W72EnTAg6j-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Note:" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" y="220.06451612903226" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-10" parent="lW0rk7_xP5W72EnTAg6j-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=25;fillColor=#e1d5e7;strokeColor=#9673a6;" value="enter note...&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(optional)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80.51612903225806" width="270" x="300" y="220.06451612903226" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-13" edge="1" parent="lW0rk7_xP5W72EnTAg6j-2" source="lW0rk7_xP5W72EnTAg6j-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=649;exitDy=50;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="lW0rk7_xP5W72EnTAg6j-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-14" parent="lW0rk7_xP5W72EnTAg6j-2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=32;" value="when you enter amount, most recent income can appear and allow you to autofill the note." vertex="1">
+          <mxGeometry height="107.35483870967742" width="649" x="735.5" y="93.93548387096774" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-15" parent="lW0rk7_xP5W72EnTAg6j-2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=35;" value="more complicated tasks to add later on..." vertex="1">
+          <mxGeometry height="67.0967741935484" width="685" x="718.25" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-16" edge="1" parent="lW0rk7_xP5W72EnTAg6j-2" source="lW0rk7_xP5W72EnTAg6j-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=654.5;exitDy=47.5;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="lW0rk7_xP5W72EnTAg6j-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-17" parent="lW0rk7_xP5W72EnTAg6j-2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=25;" value="completely optional to add note, could be auto filled from earlier (place of work). if it is and no te gusta, there will be an x to the side to clear it" vertex="1">
+          <mxGeometry height="100.64516129032259" width="654.5" x="738.75" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-18" edge="1" parent="lW0rk7_xP5W72EnTAg6j-2" source="lW0rk7_xP5W72EnTAg6j-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=654.5;exitDy=47.5;exitPerimeter=0;" target="lW0rk7_xP5W72EnTAg6j-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-19" parent="lW0rk7_xP5W72EnTAg6j-2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;autosizeText=1;fontSize=25;" value="current date is prefilled. if you click on box, calendar drop down menu appears, with current date highlighted. click on it or a different date." vertex="1">
+          <mxGeometry height="100.64516129032259" width="654.5" x="738.75" y="317.35483870967744" as="geometry" />
+        </mxCell>
+        <mxCell id="b2eaSQy4eoLNSBSApKdV-0" parent="lW0rk7_xP5W72EnTAg6j-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=50;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="INCOME" vertex="1">
+          <mxGeometry height="60" width="570" y="3.5500000000000114" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-20" parent="lW0rk7_xP5W72EnTAg6j-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=50;fillColor=#d5e8d4;strokeColor=#82b366;" value="DONE" vertex="1">
+          <mxGeometry height="60" width="550" x="150" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="lW0rk7_xP5W72EnTAg6j-21" parent="lW0rk7_xP5W72EnTAg6j-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=50;fillColor=#f8cecc;strokeColor=#b85450;" value="CANCEL" vertex="1">
+          <mxGeometry height="60" width="550" x="150" y="740" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
